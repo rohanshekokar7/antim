@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { motion, useScroll, AnimatePresence, useMotionValueEvent } from "framer-motion";
 import { ChevronDown } from "lucide-react";
@@ -26,6 +27,10 @@ export default function NavNextConfo() {
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const checkNavMode = () => {
+    if (pathname === "/faq") {
+      setNavMode("light");
+      return;
+    }
     const viewportTop = 80;
     const heroSections = document.querySelectorAll("[data-hero]");
     const darkSections = document.querySelectorAll("[data-dark-section]");
@@ -60,6 +65,7 @@ export default function NavNextConfo() {
     lastScrollY.current = y;
   });
 
+  const pathname = usePathname();
   useEffect(() => {
     const id = requestAnimationFrame(() => {
       checkNavMode();
@@ -68,7 +74,7 @@ export default function NavNextConfo() {
       setAtPageTop(y < 12);
     });
     return () => cancelAnimationFrame(id);
-  }, []);
+  }, [pathname]);
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
@@ -107,6 +113,20 @@ export default function NavNextConfo() {
         }}
         transition={{ duration: 0.3 }}
       />
+      {/* 5.1 Slim Deadline Bar */}
+      <div className="relative z-20 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 bg-[#2563eb] px-4 py-1.5 text-[11px] sm:text-xs font-semibold tracking-wide text-white">
+        <Link href="/submission" className="hover:underline">
+          Abstract Submission: <span className="font-bold">15 Dec 2026</span>
+        </Link>
+        <span className="opacity-50 hidden sm:inline">•</span>
+        <Link href="/register/conference" className="hover:underline">
+          Early Bird Registration: <span className="font-bold">10 Jan 2027</span>
+        </Link>
+        <span className="opacity-50 hidden md:inline">•</span>
+        <Link href="/register/ges" className="hidden md:inline hover:underline">
+          GES Summit: <span className="font-bold">29 Jan – 1 Feb 2027</span>
+        </Link>
+      </div>
       <motion.nav
         initial={{ y: -80 }}
         animate={{ y: 0 }}

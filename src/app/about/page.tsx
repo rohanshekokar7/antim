@@ -1,0 +1,74 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import Image from "next/image";
+import { siteContent } from "@/content/site";
+
+export const metadata: Metadata = {
+  title: "About",
+  description: `About Global Entrepreneurship Summit 2027 and the Research Conference at IIT Kharagpur.`,
+};
+
+export default function AboutPage() {
+  return (
+    <main className="min-h-screen bg-[#f4f4f5] pt-28 pb-24">
+      <div className="fixed inset-x-0 top-0 z-40 h-28 bg-[#0f172a]/95 backdrop-blur-md border-b border-white/10" aria-hidden />
+      <div className="mx-auto max-w-[1200px] px-6 lg:px-10">
+        <div className="mb-14">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#2563eb] mb-2">
+            About The Summit &amp; Conference
+          </p>
+          <h1 className="font-space-grotesk font-bold text-3xl sm:text-5xl text-[#0f172a] uppercase tracking-tight">
+            {siteContent.brand.eventName}
+          </h1>
+          <p className="mt-4 max-w-3xl text-base sm:text-lg text-[#475569] leading-relaxed">
+            {siteContent.about.bodyLead} {siteContent.about.bodyText}
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+          <div className="rounded-3xl bg-white p-8 border border-[#e2e8f0] shadow-sm">
+            <h2 className="font-space-grotesk text-2xl font-bold text-[#0f172a] uppercase">
+              About GES 2027
+            </h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-[#475569]">
+              Global Entrepreneurship Summit (GES) is the annual flagship entrepreneurship summit of Entrepreneurship Cell, IIT Kharagpur. Bringing together over 15,000 students, founders, venture capitalists, and policy leaders across 4 days, GES hosts marquee keynote addresses, startup pitch battles (Empresario), Investor Connect, Intern Carnival, and Product Expo.
+            </p>
+          </div>
+          <div className="rounded-3xl bg-[#0f172a] p-8 text-white shadow-xl">
+            <h2 className="font-space-grotesk text-2xl font-bold uppercase">
+              About the Research Conference
+            </h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-white/80">
+              Running alongside GES 2027, the Research Conference bridges scholarly rigor and venture practice. Researchers, doctoral candidates, and deep-tech practitioners present original papers, case studies, and commercialization frameworks across AI, Entrepreneurial Finance, University Spinouts, and Inclusive Innovation.
+            </p>
+          </div>
+        </div>
+
+        <div className="relative aspect-[16/7] w-full overflow-hidden rounded-3xl border border-[#e2e8f0] shadow-lg mb-14">
+          <Image
+            src="/assets/legacy/assets/about1-XcE6sFxG.jpg"
+            alt="IIT Kharagpur Entrepreneurship Cell"
+            fill
+            className="object-cover"
+            sizes="1200px"
+          />
+        </div>
+
+        <div className="flex flex-wrap gap-4">
+          <Link
+            href="/conference"
+            className="rounded-full bg-[#2563eb] px-6 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#1d4ed8]"
+          >
+            Explore Conference →
+          </Link>
+          <Link
+            href="/register"
+            className="rounded-full border border-[#0f172a] px-6 py-3 text-xs font-bold uppercase tracking-wider text-[#0f172a] hover:bg-[#0f172a] hover:text-white transition"
+          >
+            Register Now
+          </Link>
+        </div>
+      </div>
+    </main>
+  );
+}

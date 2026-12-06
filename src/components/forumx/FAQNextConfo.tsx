@@ -11,7 +11,7 @@ export default function FAQNextConfo() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section id="faq" data-dark-section className="relative overflow-hidden bg-[#000] pt-16 pb-24 lg:pt-24 lg:pb-32 text-white">
+    <section id="faq" data-dark-section className="relative overflow-x-clip bg-[#000] pt-16 pb-24 lg:pt-24 lg:pb-32 text-white">
       <DottedGlowBackground
         className="inset-0"
         gap={16}
