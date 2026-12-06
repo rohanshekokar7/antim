@@ -105,7 +105,6 @@ export default function SponsorsClient({
   return (
     <main className="min-h-screen bg-[#f4f4f5] pt-28 pb-24">
       {/* Dark backdrop for fixed white navbar */}
-      <div className="fixed inset-x-0 top-0 z-40 h-20 bg-[#0f172a]/95 backdrop-blur-md border-b border-white/10" aria-hidden />
       <div className="mx-auto max-w-[1200px] px-6 lg:px-10">
         {/* Top Navigation */}
         <div className="flex flex-wrap items-center justify-between gap-4 mb-12">

@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { useRef } from "react";
 import HoverAnimationButton from "@/components/ui/HoverAnimationButton";
 import Image from "next/image";
+import Link from "next/link";
 import { siteContent } from "@/content/site";
 
 export default function HeroNextConfo() {
@@ -92,6 +93,49 @@ export default function HeroNextConfo() {
           </div>
         </div>
       </section>
+
+      {/* Crossed Diagonal Marquee Ribbons */}
+      <div className="relative z-30 -mt-6 -mb-6 overflow-hidden py-10 select-none">
+        {/* Back dark ribbon tilted down */}
+        <div className="relative z-10 -mx-12 rotate-[1.8deg] bg-[#0f172a] border-y border-white/15 py-2.5 shadow-lg">
+          <div className="flex w-max animate-marquee-right-left items-center gap-8 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-white/85">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i} className="flex items-center gap-8 shrink-0">
+                <span>15,000+ ATTENDEES</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+                <span>IIT KHARAGPUR</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+                <span>45+ SPEAKERS</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+                <span>24+ SESSIONS</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* Front high-contrast ribbon tilted up */}
+        <div className="relative z-20 -mx-12 -mt-6 -rotate-[1.8deg] bg-[#bae6fd] py-3.5 sm:py-4 shadow-[0_14px_40px_rgba(0,0,0,0.45)]">
+          <div className="flex w-max animate-marquee-slow items-center gap-10 font-space-grotesk text-base sm:text-xl font-extrabold uppercase tracking-wider text-[#0f172a]">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i} className="flex items-center gap-10 shrink-0">
+                <Link href="/submission" className="hover:text-[#2563eb] transition-colors">
+                  ABSTRACT SUBMISSION: 15 DEC 2026
+                </Link>
+                <span className="text-[#2563eb]">✳</span>
+                <Link href="/register/conference" className="hover:text-[#2563eb] transition-colors">
+                  EARLY BIRD: 10 JAN 2027
+                </Link>
+                <span className="text-[#2563eb]">✳</span>
+                <Link href="/register/ges" className="hover:text-[#2563eb] transition-colors">
+                  GES SUMMIT 2027
+                </Link>
+                <span className="text-[#2563eb]">✳</span>
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
     </div>
   );
 }

@@ -31,7 +31,6 @@ export default function GesRegistrationPage() {
 
   return (
     <main className="min-h-screen bg-[#f4f4f5] pt-28 pb-24">
-      <div className="fixed inset-x-0 top-0 z-40 h-28 bg-[#0f172a]/95 backdrop-blur-md border-b border-white/10" aria-hidden />
       <div className="mx-auto max-w-[820px] px-6 lg:px-10">
         <div className="mb-10">
           <Link href="/register" className="text-xs font-bold uppercase tracking-wider text-[#2563eb] hover:underline">

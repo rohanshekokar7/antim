@@ -28,6 +28,10 @@ export default function NavNextConfo() {
 
   const checkNavMode = () => {
     if (pathname === "/faq") {
+      setNavMode("dark");
+      return;
+    }
+    if (pathname !== "/") {
       setNavMode("light");
       return;
     }
@@ -93,7 +97,7 @@ export default function NavNextConfo() {
     <motion.header
       className="fixed inset-x-0 top-0 z-50"
       initial={false}
-      animate={{ y: navVisible ? 0 : -80 }}
+      animate={{ y: navVisible ? "0%" : "-100%" }}
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
     >
       <motion.div
@@ -103,30 +107,16 @@ export default function NavNextConfo() {
         aria-hidden
         animate={{
           backgroundColor:
-            atPageTop
+            pathname === "/" && atPageTop
               ? "rgba(0,0,0,0)"
               : navMode === "glass"
                 ? "transparent"
                 : navMode === "dark"
                   ? "rgba(255,255,255,0.98)"
-                  : "rgba(0,0,0,0.95)",
+                  : "rgba(15,23,42,0.95)",
         }}
         transition={{ duration: 0.3 }}
       />
-      {/* 5.1 Slim Deadline Bar */}
-      <div className="relative z-20 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 bg-[#2563eb] px-4 py-1.5 text-[11px] sm:text-xs font-semibold tracking-wide text-white">
-        <Link href="/submission" className="hover:underline">
-          Abstract Submission: <span className="font-bold">15 Dec 2026</span>
-        </Link>
-        <span className="opacity-50 hidden sm:inline">•</span>
-        <Link href="/register/conference" className="hover:underline">
-          Early Bird Registration: <span className="font-bold">10 Jan 2027</span>
-        </Link>
-        <span className="opacity-50 hidden md:inline">•</span>
-        <Link href="/register/ges" className="hidden md:inline hover:underline">
-          GES Summit: <span className="font-bold">29 Jan – 1 Feb 2027</span>
-        </Link>
-      </div>
       <motion.nav
         initial={{ y: -80 }}
         animate={{ y: 0 }}

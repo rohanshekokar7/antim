@@ -11,7 +11,6 @@ export const metadata: Metadata = {
 export default function SpeakersPage() {
   return (
     <main className="min-h-[60vh] bg-[#f4f4f5] pt-24">
-      <div className="fixed inset-x-0 top-0 z-40 h-20 bg-[#0f172a]/95 backdrop-blur-md border-b border-white/10" aria-hidden />
       <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
         <h1 className="font-space-grotesk text-3xl sm:text-4xl font-bold text-[#0f172a] uppercase tracking-tight">
           {siteContent.speakersSection.headlineLine1}{" "}
