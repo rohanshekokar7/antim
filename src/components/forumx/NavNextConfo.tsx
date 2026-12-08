@@ -123,26 +123,36 @@ export default function NavNextConfo() {
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         className="relative flex h-[72px] w-full items-center justify-between px-4 sm:px-6 lg:px-8"
       >
-        <Link
-          href="/"
-          aria-label={siteContent.brand.navTitle}
-          className="relative z-10 flex items-center gap-3 shrink-0 transition-opacity duration-300 hover:opacity-85"
-        >
-          <img
-            src="/assets/logos/organiser-logo.png"
-            alt="E-Cell & RMSoEE IIT Kharagpur"
-            className={`hidden md:block h-12 lg:h-14 w-auto object-contain transition-all duration-300 ${textLight ? "invert hue-rotate-180" : ""}`}
-          />
+        <div className="relative z-10 flex items-center gap-3 shrink-0">
+          <a
+            href="https://see.iitkgp.ac.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Rajendra Mishra School of Engineering Entrepreneurship (RMSoEE), IIT Kharagpur"
+            className="hidden md:block transition-opacity duration-300 hover:opacity-85"
+          >
+            <img
+              src="/assets/logos/organiser-logo.png"
+              alt="E-Cell & RMSoEE IIT Kharagpur"
+              className={`h-12 lg:h-14 w-auto object-contain transition-all duration-300 ${textLight ? "invert hue-rotate-180" : ""}`}
+            />
+          </a>
           <span className={`hidden md:block h-7 w-px ${textLight ? "bg-white/25" : "bg-[#0f172a]/20"}`} />
-          <Image
-            src={siteContent.brand.logos.gesBanner}
-            alt={siteContent.brand.logos.gesBannerAlt}
-            width={180}
-            height={42}
-            className={`h-9 sm:h-11 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
-            priority
-          />
-        </Link>
+          <Link
+            href="/"
+            aria-label={siteContent.brand.navTitle}
+            className="transition-opacity duration-300 hover:opacity-85"
+          >
+            <Image
+              src={siteContent.brand.logos.gesBanner}
+              alt={siteContent.brand.logos.gesBannerAlt}
+              width={180}
+              height={42}
+              className={`h-9 sm:h-11 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
+              priority
+            />
+          </Link>
+        </div>
 
         {/* Desktop nav */}
         <div ref={dropdownRef} className="hidden lg:flex items-center gap-0.5">
