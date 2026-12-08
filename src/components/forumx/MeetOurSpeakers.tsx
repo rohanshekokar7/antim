@@ -13,50 +13,7 @@ export default function MeetOurSpeakers() {
   const inView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="speakers" className="relative bg-white pt-0 pb-24 lg:pb-32 overflow-hidden">
-      {/* Crossed Diagonal Marquee Ribbons before Past Speakers */}
-      <div className="relative z-20 overflow-hidden py-10 mb-10 lg:mb-16 select-none">
-        {/* Back dark ribbon tilted down */}
-        <div className="relative z-10 -mx-12 rotate-[1.8deg] bg-[#0f172a] border-y border-white/15 py-2.5 shadow-lg">
-          <div className="flex w-max animate-marquee-right-left items-center gap-8 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-white/85">
-            {Array.from({ length: 6 }).map((_, i) => (
-              <span key={i} className="flex items-center gap-8 shrink-0">
-                <span>15,000+ ATTENDEES</span>
-                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
-                <span>IIT KHARAGPUR</span>
-                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
-                <span>45+ SPEAKERS</span>
-                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
-                <span>24+ SESSIONS</span>
-                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
-              </span>
-            ))}
-          </div>
-        </div>
-
-        {/* Front high-contrast ribbon tilted up */}
-        <div className="relative z-20 -mx-12 -mt-6 -rotate-[1.8deg] bg-[#bae6fd] py-3.5 sm:py-4 shadow-[0_14px_40px_rgba(15,23,42,0.2)]">
-          <div className="flex w-max animate-marquee-slow items-center gap-10 font-space-grotesk text-base sm:text-xl font-extrabold uppercase tracking-wider text-[#0f172a]">
-            {Array.from({ length: 6 }).map((_, i) => (
-              <span key={i} className="flex items-center gap-10 shrink-0">
-                <Link href="/submission" className="hover:text-[#2563eb] transition-colors">
-                  SUBMISSION DEADLINE: 20 JAN 2027
-                </Link>
-                <span className="text-[#2563eb]">✳</span>
-                <Link href="/register/conference" className="hover:text-[#2563eb] transition-colors">
-                  EARLY BIRD: 10 JAN 2027
-                </Link>
-                <span className="text-[#2563eb]">✳</span>
-                <Link href="/register/ges" className="hover:text-[#2563eb] transition-colors">
-                  GES SUMMIT 2027
-                </Link>
-                <span className="text-[#2563eb]">✳</span>
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-
+    <section id="speakers" className="relative bg-white pt-14 pb-10 lg:pt-28 lg:pb-14 overflow-hidden">
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         {/* Header */}
         <motion.div
@@ -154,6 +111,49 @@ export default function MeetOurSpeakers() {
               </div>
             </motion.div>
           ))}
+        </div>
+      </div>
+
+      {/* Crossed Diagonal Marquee Ribbons below Past Speakers (no shadow) */}
+      <div className="relative z-20 overflow-hidden py-10 mt-14 lg:mt-20 select-none">
+        {/* Back dark ribbon tilted down */}
+        <div className="relative z-10 -mx-12 rotate-[1.8deg] bg-[#0f172a] border-y border-white/15 py-2.5">
+          <div className="flex w-max animate-marquee-right-left items-center gap-8 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.25em] text-white/85">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i} className="flex items-center gap-8 shrink-0">
+                <span>15,000+ ATTENDEES</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+                <span>IIT KHARAGPUR</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+                <span>45+ SPEAKERS</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+                <span>24+ SESSIONS</span>
+                <span className="h-1.5 w-1.5 rounded-full bg-[#bae6fd]" />
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* Front high-contrast ribbon tilted up */}
+        <div className="relative z-20 -mx-12 -mt-6 -rotate-[1.8deg] bg-[#bae6fd] py-3.5 sm:py-4">
+          <div className="flex w-max animate-marquee-slow items-center gap-10 font-space-grotesk text-base sm:text-xl font-extrabold uppercase tracking-wider text-[#0f172a]">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i} className="flex items-center gap-10 shrink-0">
+                <Link href="/submission" className="hover:text-[#2563eb] transition-colors">
+                  SUBMISSION DEADLINE: 20 JAN 2027
+                </Link>
+                <span className="text-[#2563eb]">✳</span>
+                <Link href="/register/conference" className="hover:text-[#2563eb] transition-colors">
+                  EARLY BIRD: 10 JAN 2027
+                </Link>
+                <span className="text-[#2563eb]">✳</span>
+                <Link href="/register/ges" className="hover:text-[#2563eb] transition-colors">
+                  GES SUMMIT 2027
+                </Link>
+                <span className="text-[#2563eb]">✳</span>
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>

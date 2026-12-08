@@ -80,13 +80,13 @@ export const siteContent = {
         "IIT Kharagpur Platinum Jubilee, Entrepreneurship Cell IIT Kharagpur, and Rajendra Mishra School of Engineering Entrepreneurship",
       gesBanner: "/assets/logos/ges-logo-banner.png",
       gesBannerAlt:
-        "Global Entrepreneurship Summit — Odyssey of Opulence, 30th Jan - 1st Feb",
+        "Global Entrepreneurship Summit — Odyssey of Opulence, 5th – 7th March 2027",
     },
     eventName: "Global Entrepreneurship Summit 2027",
     conferenceName: "Entrepreneurship and Product Innovation Conference",
     tagline: "ODYSSEY OF OPULENCE",
     description:
-      "Global Entrepreneurship Summit 2027 (GES 2027) — India's largest student-run entrepreneurial summit, alongside the Entrepreneurship and Product Innovation Conference. 30th January to 1st February 2027 · IIT Kharagpur, India.",
+      "Global Entrepreneurship Summit 2027 (GES 2027) — India's largest student-run entrepreneurial summit, alongside the Entrepreneurship and Product Innovation Conference. 5th to 7th March 2027 · IIT Kharagpur, India.",
     url:
       process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
       "https://ges-2026.vercel.app",
@@ -108,11 +108,11 @@ export const siteContent = {
       icbm: "22.3149, 87.3105",
     },
     event: {
-      startDate: "2027-01-30T09:00:00+05:30",
-      endDate: "2027-02-01T18:00:00+05:30",
+      startDate: "2027-03-05T09:00:00+05:30",
+      endDate: "2027-03-07T18:00:00+05:30",
       timeZone: "Asia/Kolkata",
-      datesText: "30TH JANUARY TO 1ST FEBRUARY 2027",
-      shortDatesText: "30 Jan – 1 Feb 2027",
+      datesText: "5TH TO 7TH MARCH 2027",
+      shortDatesText: "5 – 7 Mar 2027",
       venue: "IIT Kharagpur",
       cityCountry: "Kharagpur, India",
     },
@@ -159,7 +159,7 @@ export const siteContent = {
     ctaLabel: "REGISTER NOW",
     ctaHref: "/register",
     locationLabel: "IIT Kharagpur, India",
-    dateLabel: "30 Jan – 1 Feb 2027",
+    dateLabel: "5 – 7 Mar 2027",
   },
 
   about: {
@@ -178,9 +178,9 @@ export const siteContent = {
         alt: "Entrepreneurs and leaders networking during GES",
       },
     ],
-    dateLabel: "30 Jan – 1 Feb 2027",
+    dateLabel: "5 – 7 Mar 2027",
     venueLabel: "IIT Kharagpur",
-    countdownTargetIso: "2027-01-30T09:00:00+05:30",
+    countdownTargetIso: "2027-03-05T09:00:00+05:30",
     impactCounters: [
       { value: 60, suffix: "+", decimals: 0, label: "SPEAKERS" },
       { value: 2700, suffix: "+", decimals: 0, label: "PARTICIPANTS" },
@@ -496,7 +496,7 @@ export const siteContent = {
         ],
         bg: "bg-[#bae6fd]",
         ctaLabel: "Register for GES",
-        note: "Summit Dates: 30TH JANUARY TO 1ST FEBRUARY 2027",
+        note: "Summit Dates: 5TH TO 7TH MARCH 2027",
       },
       {
         name: "PRESENTER (AUTHOR)",
@@ -756,7 +756,7 @@ export const siteContent = {
     items: [
       {
         q: "When and where is GES 2027 held?",
-        a: "30TH JANUARY TO 1ST FEBRUARY 2027 at IIT Kharagpur, Kharagpur, India (Asia/Kolkata). Start Time: 09:00 IST [TBD].",
+        a: "5TH TO 7TH MARCH 2027 at IIT Kharagpur, Kharagpur, India (Asia/Kolkata). Start Time: 09:00 IST [TBD].",
       },
       {
         q: "What is included in GES 2027 Summit Registration vs Conference Registration?",

@@ -38,7 +38,7 @@ export default function AboutPage() {
               About the Entrepreneurship and Product Innovation Conference
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-white/80">
-              Running alongside GES 2027 (30 Jan – 1 Feb 2027), the Entrepreneurship and Product Innovation Conference bridges scholarly rigor and venture practice. Researchers, product leaders, and deep-tech practitioners present original papers, case studies, and commercialization frameworks across AI, Entrepreneurial Finance, University Spinouts, and Inclusive Innovation.
+              Running alongside GES 2027 (5 – 7 Mar 2027), the Entrepreneurship and Product Innovation Conference bridges scholarly rigor and venture practice. Researchers, product leaders, and deep-tech practitioners present original papers, case studies, and commercialization frameworks across AI, Entrepreneurial Finance, University Spinouts, and Inclusive Innovation.
             </p>
           </div>
         </div>
@@ -67,6 +67,11 @@ export default function AboutPage() {
               src="/assets/logos/kgp-forge.png"
               alt="KGP Forge — Accelerator For KGPians"
               className="h-11 sm:h-12 w-auto object-contain invert mix-blend-multiply"
+            />
+            <img
+              src="/assets/logos/springer.png"
+              alt="Springer"
+              className="h-11 sm:h-12 w-auto object-contain"
             />
           </div>
         </div>

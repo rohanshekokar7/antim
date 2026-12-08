@@ -126,7 +126,7 @@ export default function NavNextConfo() {
         <Link
           href="/"
           aria-label={siteContent.brand.navTitle}
-          className="relative z-10 flex items-center shrink-0 transition-opacity duration-300 hover:opacity-80"
+          className="relative z-10 flex items-center gap-3 shrink-0 transition-opacity duration-300 hover:opacity-85"
         >
           {navMode === "glass" ? (
             <Image
@@ -134,7 +134,7 @@ export default function NavNextConfo() {
               alt={siteContent.brand.logos.ecellHeaderAlt}
               width={260}
               height={52}
-              className="h-10 sm:h-12 w-auto object-contain transition-all duration-300"
+              className="h-9 sm:h-11 w-auto object-contain transition-all duration-300"
               priority
             />
           ) : (
@@ -143,10 +143,28 @@ export default function NavNextConfo() {
               alt={siteContent.brand.logos.gesBannerAlt}
               width={180}
               height={42}
-              className={`h-8 sm:h-10 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
+              className={`h-8 sm:h-9 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
               priority
             />
           )}
+          <span className={`hidden md:block h-6 w-px ${textLight ? "bg-white/25" : "bg-[#0f172a]/20"}`} />
+          <img
+            src="/assets/logos/organiser-logo.png"
+            alt="E-Cell & RMSoEE IIT Kharagpur"
+            className={`hidden md:block h-7 lg:h-8 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
+          />
+          <img
+            src="/assets/logos/kgp-forge.png"
+            alt="KGP Forge"
+            className={`hidden xl:block h-7 w-auto object-contain transition-all duration-300 ${textLight ? "mix-blend-screen" : "invert mix-blend-multiply"}`}
+          />
+          <span className={`hidden xl:inline-flex items-center rounded px-2 py-0.5 ${textLight ? "bg-white" : ""}`}>
+            <img
+              src="/assets/logos/springer.png"
+              alt="Springer"
+              className="h-6 w-auto object-contain"
+            />
+          </span>
         </Link>
 
         {/* Desktop nav */}

@@ -17,21 +17,21 @@ import {
 const featuredTopics = [
   {
     track: "Track 01",
-    title: "Zero-to-One Product Discovery & PMF",
+    title: "AI, Data Science & Intelligent Systems",
     description:
-      "Customer validation, rapid MVP iteration, achieving Product-Market Fit, and early user acquisition for emerging startups.",
+      "Applied AI/ML, foundation models, agentic systems, and data-driven product innovation for scalable startups.",
   },
   {
     track: "Track 02",
-    title: "Startup Fundraising, Seed Capital & Unit Economics",
+    title: "Semiconductors, Electronics & Smart Hardware",
     description:
-      "Pitching angel investors and VCs, term sheets, cap-table strategy, burn management, and capital-efficient unit economics.",
+      "Chip design, embedded systems, IoT devices, and hardware-software co-design from prototype to manufacturing.",
   },
   {
     track: "Track 03",
-    title: "AI-Native Products & DeepTech Commercialization",
+    title: "Healthcare, MedTech & Bio-Innovation",
     description:
-      "Building defensible AI/ML, SaaS, and hardware startups from campus prototype to enterprise-grade global scale.",
+      "Digital health, medical devices, diagnostics, biotechnology, and affordable clinical care delivery.",
   },
 ];
 
@@ -92,13 +92,13 @@ export default function ConferenceAndTopics() {
               className="lg:col-span-5"
             >
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#60a5fa] mb-3">
-                30 Jan – 1 Feb 2027 · Deadline: 20 Jan 2027
+                5 – 7 Mar 2027 · Deadline: 20 Jan 2027
               </p>
               <h2 className="font-space-grotesk font-bold text-[2rem] sm:text-[2.6rem] leading-[1.08] tracking-tight uppercase">
                 Entrepreneurship and Product Innovation Conference
               </h2>
               <p className="mt-4 text-[16px] leading-relaxed text-white/75">
-                Co-hosted on the same dates as Global Entrepreneurship Summit 2027 (30 Jan – 1 Feb 2027) at IIT Kharagpur, the Entrepreneurship and Product Innovation Conference convenes scholars, product leaders, and founders to examine venture creation, product innovation, and entrepreneurial policy. Submission deadline: 20th January 2027.
+                Co-hosted on the same dates as Global Entrepreneurship Summit 2027 (5 – 7 Mar 2027) at IIT Kharagpur, the Entrepreneurship and Product Innovation Conference convenes scholars, product leaders, and founders to examine venture creation, product innovation, and entrepreneurial policy. Submission deadline: 20th January 2027.
               </p>
 
               {/* Fact block & counters */}
@@ -153,6 +153,13 @@ export default function ConferenceAndTopics() {
                     alt="KGP Forge — Accelerator For KGPians"
                     className="h-10 sm:h-12 w-auto object-contain mix-blend-screen"
                   />
+                  <div className="rounded-lg bg-white px-3 py-1.5">
+                    <img
+                      src="/assets/logos/springer.png"
+                      alt="Springer"
+                      className="h-9 sm:h-11 w-auto object-contain"
+                    />
+                  </div>
                 </div>
               </div>
             </motion.div>

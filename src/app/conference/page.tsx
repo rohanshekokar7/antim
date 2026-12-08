@@ -11,39 +11,81 @@ export const metadata: Metadata = {
 const discussionTopics = [
   {
     track: "Track 01",
-    title: "Zero-to-One Product Discovery & PMF",
+    title: "AI, Data Science & Intelligent Systems",
     description:
-      "Customer validation, rapid MVP iteration, achieving Product-Market Fit, and early user acquisition for emerging startups.",
+      "Applied AI/ML, foundation models, agentic systems, and data-driven product innovation for scalable startups.",
   },
   {
     track: "Track 02",
-    title: "Startup Fundraising, Seed Capital & Unit Economics",
+    title: "Semiconductors, Electronics & Smart Hardware",
     description:
-      "Pitching angel investors and VCs, term sheets, cap-table strategy, burn management, and capital-efficient unit economics.",
+      "Chip design, embedded systems, IoT devices, and hardware-software co-design from prototype to manufacturing.",
   },
   {
     track: "Track 03",
-    title: "AI-Native Products & DeepTech Commercialization",
+    title: "Healthcare, MedTech & Bio-Innovation",
     description:
-      "Building defensible AI/ML, SaaS, and hardware startups from campus prototype to enterprise-grade global scale.",
+      "Digital health, medical devices, diagnostics, biotechnology, and affordable clinical care delivery.",
   },
   {
     track: "Track 04",
-    title: "Go-To-Market, Growth Loops & Brand Building",
+    title: "Agriculture, FoodTech & Rural Innovation",
     description:
-      "Product-led growth (PLG), B2B/D2C distribution playbooks, pricing models, and high-retention customer onboarding.",
+      "Precision agriculture, supply-chain cold storage, food processing, and rural livelihood technologies.",
   },
   {
     track: "Track 05",
-    title: "Startup Operations, Founding Teams & Hiring",
+    title: "CleanTech, ClimateTech & Sustainable Energy",
     description:
-      "Co-founder dynamics, hiring your first 20 builders, ESOP design, and sustaining execution velocity under constraints.",
+      "Renewable energy, battery storage, EV ecosystems, carbon accounting, and circular-economy ventures.",
   },
   {
     track: "Track 06",
-    title: "Founder Resilience, Governance & Global Expansion",
+    title: "Advanced Manufacturing, Industry 4.0 & MSME Innovation",
     description:
-      "Navigating pivots, startup board governance, cross-border scaling from India, and building enduring category leaders.",
+      "Smart factories, robotics, industrial automation, and digital transformation for high-growth MSMEs.",
+  },
+  {
+    track: "Track 07",
+    title: "Mobility, Automotive, Aerospace & Defence Technologies",
+    description:
+      "Autonomous systems, drones, space-tech, next-gen mobility, and dual-use defence innovations.",
+  },
+  {
+    track: "Track 08",
+    title: "FinTech, Digital Commerce & Financial Inclusion",
+    description:
+      "Digital payments, embedded finance, credit underwriting, ONDC commerce, and inclusive financial products.",
+  },
+  {
+    track: "Track 09",
+    title: "EdTech, Skilling & Future of Work",
+    description:
+      "AI-assisted learning, vocational upskilling, talent marketplaces, and workforce readiness platforms.",
+  },
+  {
+    track: "Track 10",
+    title: "Social Entrepreneurship, Inclusive Innovation & Development",
+    description:
+      "Impact-first ventures solving grassroots challenges in education, sanitation, accessibility, and civic tech.",
+  },
+  {
+    track: "Track 11",
+    title: "MSME, Traditional Industries & Grassroots Entrepreneurship",
+    description:
+      "Modernizing heritage crafts, handlooms, regional enterprises, and community-led rural businesses.",
+  },
+  {
+    track: "Track 12",
+    title: "Smart Infrastructure, Water, Construction & Urban Solutions",
+    description:
+      "ConTech, water-tech, smart grids, sustainable materials, and resilient urban mobility & housing.",
+  },
+  {
+    track: "Track 13",
+    title: "Women's Entrepreneurship, Women-led Startups & Gender-inclusive Innovation",
+    description:
+      "Scaling women-founded ventures, equitable access to capital, and gender-inclusive product ecosystems.",
   },
 ];
 
@@ -51,7 +93,7 @@ const conferenceFormats = [
   {
     type: "Panel Discussion",
     title: "Academia-Industry Spinouts & IP Commercialization",
-    time: "30 Jan 2027 · 11:00 – 12:30 IST",
+    time: "5 Mar 2027 · 11:00 – 12:30 IST",
     room: "Plenary Hall A, IIT Kharagpur",
     speakers: "Founders, University TTO Heads & Institutional VCs",
     note: "Open to all registered delegates",
@@ -59,7 +101,7 @@ const conferenceFormats = [
   {
     type: "Keynote Session",
     title: "Frontier Entrepreneurship & Scientific Venture Cycles",
-    time: "30 Jan 2027 · 09:30 – 10:30 IST",
+    time: "5 Mar 2027 · 09:30 – 10:30 IST",
     room: "Kalidas Auditorium, IIT Kharagpur",
     speakers: "Global Founders & Policy Leaders",
     note: "Main Summit & Conference Plenary",
@@ -67,7 +109,7 @@ const conferenceFormats = [
   {
     type: "Workshop",
     title: "Translating Research into Venture Pilots & Mixed-Methods Design",
-    time: "31 Jan 2027 · 10:30 – 12:30 IST",
+    time: "6 Mar 2027 · 10:30 – 12:30 IST",
     room: "Nalanda Seminar Complex",
     speakers: "Senior Researchers & Venture Builders",
     note: "Limited to 60 seats · Add during registration",
@@ -87,14 +129,14 @@ export default function ConferencePage() {
             Entrepreneurship and Product Innovation Conference
           </h1>
           <p className="mt-4 max-w-3xl text-base sm:text-lg text-white/80 leading-relaxed">
-            Held on the same dates as GES 2027 (30 Jan – 1 Feb 2027) at IIT Kharagpur, the Entrepreneurship and Product Innovation Conference brings together faculty, doctoral scholars, product leaders, and deep-tech founders. Submission deadline is 20th January 2027.
+            Held on the same dates as GES 2027 (5 – 7 Mar 2027) at IIT Kharagpur, the Entrepreneurship and Product Innovation Conference brings together faculty, doctoral scholars, product leaders, and deep-tech founders. Submission deadline is 20th January 2027.
           </p>
 
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-white/10 pt-8 text-sm">
             <div className="flex items-center gap-3">
               <Calendar className="h-5 w-5 text-[#60a5fa] shrink-0" />
               <div>
-                <p className="font-bold">30 Jan – 1 Feb 2027</p>
+                <p className="font-bold">5 – 7 Mar 2027</p>
                 <p className="text-white/60">Same dates as GES · 09:00 IST Daily</p>
               </div>
             </div>
@@ -140,6 +182,13 @@ export default function ConferencePage() {
               alt="KGP Forge — Accelerator For KGPians"
               className="h-11 sm:h-12 w-auto object-contain mix-blend-screen"
             />
+            <div className="rounded-lg bg-white px-3 py-1.5">
+              <img
+                src="/assets/logos/springer.png"
+                alt="Springer"
+                className="h-9 sm:h-11 w-auto object-contain"
+              />
+            </div>
           </div>
         </section>
 

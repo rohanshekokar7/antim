@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Calendar, CheckCircle2, FileText, Upload } from "lucide-react";
+import { Calendar, CheckCircle2, Download, FileText, Upload } from "lucide-react";
 
 const timeline = [
   { milestone: "Call for papers & proposals opens", date: "15 Nov 2026 (IST)", status: "Open" },
@@ -10,16 +10,23 @@ const timeline = [
   { milestone: "Early bird registration deadline", date: "10 Jan 2027, 23:59 IST", status: "Open" },
   { milestone: "Notification of acceptance", date: "24 Jan 2027 (IST)", status: "Upcoming" },
   { milestone: "Final registration deadline", date: "27 Jan 2027, 23:59 IST", status: "Upcoming" },
-  { milestone: "Conference dates (same as GES 2027)", date: "30 Jan – 1 Feb 2027 (IST)", status: "Upcoming" },
+  { milestone: "Conference dates (same as GES 2027)", date: "5 – 7 Mar 2027 (IST)", status: "Upcoming" },
 ];
 
 const tracks = [
-  "Track 01: Zero-to-One Product Discovery & PMF",
-  "Track 02: Startup Fundraising, Seed Capital & Unit Economics",
-  "Track 03: AI-Native Products & DeepTech Commercialization",
-  "Track 04: Go-To-Market, Growth Loops & Brand Building",
-  "Track 05: Startup Operations, Founding Teams & Hiring",
-  "Track 06: Founder Resilience, Governance & Global Expansion",
+  "Track 01: AI, Data Science & Intelligent Systems",
+  "Track 02: Semiconductors, Electronics & Smart Hardware",
+  "Track 03: Healthcare, MedTech & Bio-Innovation",
+  "Track 04: Agriculture, FoodTech & Rural Innovation",
+  "Track 05: CleanTech, ClimateTech & Sustainable Energy",
+  "Track 06: Advanced Manufacturing, Industry 4.0 & MSME Innovation",
+  "Track 07: Mobility, Automotive, Aerospace & Defence Technologies",
+  "Track 08: FinTech, Digital Commerce & Financial Inclusion",
+  "Track 09: EdTech, Skilling & Future of Work",
+  "Track 10: Social Entrepreneurship, Inclusive Innovation & Development",
+  "Track 11: MSME, Traditional Industries & Grassroots Entrepreneurship",
+  "Track 12: Smart Infrastructure, Water, Construction & Urban Solutions",
+  "Track 13: Women's Entrepreneurship, Women-led Startups & Gender-inclusive Innovation",
 ];
 
 export default function SubmissionPage() {
@@ -54,7 +61,7 @@ export default function SubmissionPage() {
             Submission Guidelines, Format &amp; Portal
           </h1>
           <p className="mt-3 max-w-3xl text-[#475569]">
-            Review the official submission guidelines, formatting specifications, and deadline (<span className="font-bold text-[#0f172a]">20th January 2027, 23:59 IST</span>) for the Entrepreneurship and Product Innovation Conference (30 Jan – 1 Feb 2027 at IIT Kharagpur).
+            Review the official submission guidelines, formatting specifications, and deadline (<span className="font-bold text-[#0f172a]">20th January 2027, 23:59 IST</span>) for the Entrepreneurship and Product Innovation Conference (5 – 7 Mar 2027 at IIT Kharagpur).
           </p>
         </div>
 
@@ -65,10 +72,10 @@ export default function SubmissionPage() {
               Submission Guidelines
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm text-[#475569] leading-relaxed list-disc pl-5">
-              <li>Submit original, unpublished work aligned with any of the 6 conference tracks.</li>
+              <li>Submit original, unpublished work aligned with any of the 13 conference tracks.</li>
               <li>Accepted categories: Abstracts, Full Research Papers, Teaching Case Studies, and Product/Venture Pitch Decks.</li>
               <li>All submissions are due by <strong className="text-[#0f172a]">20th January 2027 (23:59 IST)</strong>.</li>
-              <li>At least one author must complete Conference Registration to present in person at IIT Kharagpur (30 Jan – 1 Feb 2027).</li>
+              <li>At least one author must complete Conference Registration to present in person at IIT Kharagpur (5 – 7 Mar 2027).</li>
               <li>Submissions undergo editorial &amp; peer screening; plagiarism above 15% results in automatic rejection.</li>
             </ul>
           </div>
@@ -78,12 +85,19 @@ export default function SubmissionPage() {
               Submission Format &amp; Structure
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm text-white/80 leading-relaxed list-disc pl-5">
-              <li><strong className="text-white">File Format:</strong> PDF or DOCX (max 10 MB; Pitch Decks in PDF).</li>
-              <li><strong className="text-white">Typography &amp; Layout:</strong> A4 page, 1-inch margins, Times New Roman or Inter 11 pt, 1.5 line spacing.</li>
-              <li><strong className="text-white">Length Limits:</strong> Abstracts 250–400 words; Full Papers 4,000–7,000 words; Case Studies 2,500–5,000 words; Pitch Decks 10–15 slides.</li>
-              <li><strong className="text-white">Citation Style:</strong> APA 7th Edition or IEEE numbered references.</li>
-              <li><strong className="text-white">Required Sections:</strong> Title, Author(s) &amp; Affiliation, Abstract, 4–6 Keywords, Introduction, Methodology/Design, Findings, and References.</li>
+              <li><strong className="text-white">Page Limit:</strong> Minimum <strong className="text-white">4 pages</strong>, Maximum <strong className="text-white">10 pages</strong> (including figures, tables, and references).</li>
+              <li><strong className="text-white">File Format:</strong> PDF or DOCX (max 10 MB) following the official 13-section case study template.</li>
+              <li><strong className="text-white">Abstract &amp; Keywords:</strong> 150–200 words summarizing problem, innovation, validation, and impact, plus sector-specific keywords.</li>
+              <li><strong className="text-white">Required Sections (I–XIII):</strong> Introduction, Product Concept &amp; Value Proposition, Solution Design, Customer Validation &amp; Testing, Roadmap, Market Opportunity, Business Model &amp; GTM, Operations, Regulatory/Sustainability, Impact, Funding, Risks, and Conclusion.</li>
+              <li><strong className="text-white">Citation Style:</strong> IEEE numbered or APA 7th Edition references.</li>
             </ul>
+            <a
+              href="/templates/Product_Innovation_and_Entrepreneurship_Inclusive_Case_Study_Template.docx"
+              download
+              className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#2563eb] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-[#1d4ed8]"
+            >
+              <Download className="h-4 w-4" /> Download Official Template (.DOCX)
+            </a>
           </div>
         </section>
 
@@ -226,7 +240,7 @@ export default function SubmissionPage() {
 
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-[#475569] mb-2">
-                  Abstract (max 400 words) *
+                  Abstract (150–200 words) *
                 </label>
                 <textarea
                   required
