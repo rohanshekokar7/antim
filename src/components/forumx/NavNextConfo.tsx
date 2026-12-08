@@ -128,25 +128,14 @@ export default function NavNextConfo() {
           aria-label={siteContent.brand.navTitle}
           className="relative z-10 flex items-center gap-3 shrink-0 transition-opacity duration-300 hover:opacity-85"
         >
-          {navMode === "glass" ? (
-            <Image
-              src={siteContent.brand.logos.ecellHeader}
-              alt={siteContent.brand.logos.ecellHeaderAlt}
-              width={260}
-              height={52}
-              className="h-9 sm:h-11 w-auto object-contain transition-all duration-300"
-              priority
-            />
-          ) : (
-            <Image
-              src={siteContent.brand.logos.gesBanner}
-              alt={siteContent.brand.logos.gesBannerAlt}
-              width={180}
-              height={42}
-              className={`h-8 sm:h-9 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
-              priority
-            />
-          )}
+          <Image
+            src={siteContent.brand.logos.gesBanner}
+            alt={siteContent.brand.logos.gesBannerAlt}
+            width={180}
+            height={42}
+            className={`h-8 sm:h-9 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
+            priority
+          />
           <span className={`hidden md:block h-6 w-px ${textLight ? "bg-white/25" : "bg-[#0f172a]/20"}`} />
           <img
             src="/assets/logos/organiser-logo.png"

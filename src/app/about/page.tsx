@@ -73,6 +73,16 @@ export default function AboutPage() {
               alt="Springer"
               className="h-11 sm:h-12 w-auto object-contain"
             />
+            <img
+              src="/assets/logos/make-in-india.svg"
+              alt="Make in India — Government of India Initiative"
+              className="h-11 sm:h-12 w-auto object-contain rounded-lg border border-[#e2e8f0]"
+            />
+            <img
+              src="/assets/logos/startup-india.svg"
+              alt="Startup India — DPIIT, Government of India"
+              className="h-11 sm:h-12 w-auto object-contain rounded-lg border border-[#e2e8f0]"
+            />
           </div>
         </div>
 
