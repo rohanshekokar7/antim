@@ -5,7 +5,7 @@ import { siteContent } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `About Global Entrepreneurship Summit 2027 and the Entrepreneurship and Product Innovation Conference at IIT Kharagpur.`,
+  description: `About Global Entrepreneurship Summit 2027 and the Product Innovation & Entrepreneurship at IIT Kharagpur.`,
 };
 
 export default function AboutPage() {
@@ -35,10 +35,10 @@ export default function AboutPage() {
           </div>
           <div className="rounded-3xl bg-[#0f172a] p-8 text-white shadow-xl">
             <h2 className="font-space-grotesk text-2xl font-bold uppercase">
-              About the Entrepreneurship and Product Innovation Conference
+              About the Product Innovation & Entrepreneurship
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-white/80">
-              Running alongside GES 2027 (5 – 7 Mar 2027), the Entrepreneurship and Product Innovation Conference bridges scholarly rigor and venture practice. Researchers, product leaders, and deep-tech practitioners present original papers, case studies, and commercialization frameworks across AI, Entrepreneurial Finance, University Spinouts, and Inclusive Innovation.
+              Running alongside GES 2027 (5 – 7 Mar 2027), the Product Innovation & Entrepreneurship bridges scholarly rigor and venture practice. Researchers, product leaders, and deep-tech practitioners present original papers, case studies, and commercialization frameworks across AI, Entrepreneurial Finance, University Spinouts, and Inclusive Innovation.
             </p>
           </div>
         </div>

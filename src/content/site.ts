@@ -83,10 +83,10 @@ export const siteContent = {
         "Global Entrepreneurship Summit — Odyssey of Opulence, 5th – 7th March 2027",
     },
     eventName: "Global Entrepreneurship Summit 2027",
-    conferenceName: "Entrepreneurship and Product Innovation Conference",
+    conferenceName: "Product Innovation & Entrepreneurship",
     tagline: "ODYSSEY OF OPULENCE",
     description:
-      "Global Entrepreneurship Summit 2027 (GES 2027) — India's largest student-run entrepreneurial summit, alongside the Entrepreneurship and Product Innovation Conference. 5th to 7th March 2027 · IIT Kharagpur, India.",
+      "Global Entrepreneurship Summit 2027 (GES 2027) — India's largest student-run entrepreneurial summit, alongside the Product Innovation & Entrepreneurship. 5th to 7th March 2027 · IIT Kharagpur, India.",
     url:
       process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
       "https://ges-2026.vercel.app",
@@ -96,7 +96,7 @@ export const siteContent = {
       "Global Entrepreneurship Summit",
       "IIT Kharagpur",
       "Entrepreneurship Cell",
-      "Entrepreneurship and Product Innovation Conference",
+      "Product Innovation & Entrepreneurship",
       "Kharagpur",
       "2027",
       "keynotes",
@@ -155,7 +155,7 @@ export const siteContent = {
     headlineLine2: "SUMMIT 2027",
     tagline: "ODYSSEY OF OPULENCE",
     description:
-      "Global Entrepreneurship Summit 2027 — India's largest student-run entrepreneurial summit, alongside the Entrepreneurship and Product Innovation Conference.",
+      "Global Entrepreneurship Summit 2027 — India's largest student-run entrepreneurial summit, alongside the Product Innovation & Entrepreneurship.",
     ctaLabel: "REGISTER NOW",
     ctaHref: "/register",
     locationLabel: "IIT Kharagpur, India",
@@ -500,13 +500,13 @@ export const siteContent = {
       },
       {
         name: "PRESENTER (AUTHOR)",
-        subtitle: "Entrepreneurship and Product Innovation Conference",
+        subtitle: "Product Innovation & Entrepreneurship",
         price: "₹4,500",
         original: "₹6,000",
         features: [
           "For authors presenting an accepted abstract",
           "Full paper, case study, or pitch deck",
-          "All Entrepreneurship and Product Innovation Conference tracks",
+          "All Product Innovation & Entrepreneurship tracks",
           "Plenary sessions & proceedings",
           "USD rate: $90 early-bird / $120 regular",
         ],
@@ -520,7 +520,7 @@ export const siteContent = {
         price: "₹5,500",
         original: "₹7,500",
         features: [
-          "Full access to all Entrepreneurship and Product Innovation Conference tracks",
+          "Full access to all Product Innovation & Entrepreneurship tracks",
           "Plenary sessions & proceedings",
           "Cross-sector networking blocks",
           "Student rate available (₹2,500 / ₹3,500)",
@@ -760,10 +760,10 @@ export const siteContent = {
       },
       {
         q: "What is included in GES 2027 Summit Registration vs Conference Registration?",
-        a: "GES 2027 Summit Registration offers Free Admission (Default) for keynotes, founder panels, ecosystem sessions, and networking. Conference Registration is for presenters, academic delegates, doctoral scholars, and accompanying guests of the Entrepreneurship and Product Innovation Conference.",
+        a: "GES 2027 Summit Registration offers Free Admission (Default) for keynotes, founder panels, ecosystem sessions, and networking. Conference Registration is for presenters, academic delegates, doctoral scholars, and accompanying guests of the Product Innovation & Entrepreneurship.",
       },
       {
-        q: "What formats can be submitted to the Entrepreneurship and Product Innovation Conference?",
+        q: "What formats can be submitted to the Product Innovation & Entrepreneurship?",
         a: "Authors may submit Abstracts (up to 300 words), Full Papers (recommended 4,000–7,000 words including references [TBD]), Case Studies, or Pitch Decks in PDF (.pdf) or Word (.docx), maximum 10 MB.",
       },
       {
@@ -868,7 +868,7 @@ export const siteContent = {
         },
         {
           heading: "2. Purpose & Legal Basis",
-          body: "Your data is processed solely to administer GES 2027 and the Entrepreneurship and Product Innovation Conference, issue receipts and submission updates, and maintain event safety.",
+          body: "Your data is processed solely to administer GES 2027 and the Product Innovation & Entrepreneurship, issue receipts and submission updates, and maintain event safety.",
         },
         {
           heading: "3. Payment Security",

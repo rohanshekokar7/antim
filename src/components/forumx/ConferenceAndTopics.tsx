@@ -80,7 +80,7 @@ const benefits = [
 export default function ConferenceAndTopics() {
   return (
     <>
-      {/* 5.5 & 5.6 Entrepreneurship and Product Innovation Conference + Discussion Topics */}
+      {/* 5.5 & 5.6 Product Innovation & Entrepreneurship + Discussion Topics */}
       <section id="conference" className="bg-[#0f172a] py-20 lg:py-28 text-white">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
@@ -95,10 +95,10 @@ export default function ConferenceAndTopics() {
                 5 – 7 Mar 2027 · Deadline: 20 Jan 2027
               </p>
               <h2 className="font-space-grotesk font-bold text-[2rem] sm:text-[2.6rem] leading-[1.08] tracking-tight uppercase">
-                Entrepreneurship and Product Innovation Conference
+                Product Innovation & Entrepreneurship
               </h2>
               <p className="mt-4 text-[16px] leading-relaxed text-white/75">
-                Co-hosted on the same dates as Global Entrepreneurship Summit 2027 (5 – 7 Mar 2027) at IIT Kharagpur, the Entrepreneurship and Product Innovation Conference convenes scholars, product leaders, and founders to examine venture creation, product innovation, and entrepreneurial policy. Submission deadline: 20th January 2027.
+                Co-hosted on the same dates as Global Entrepreneurship Summit 2027 (5 – 7 Mar 2027) at IIT Kharagpur, the Product Innovation & Entrepreneurship convenes scholars, product leaders, and founders to examine venture creation, product innovation, and entrepreneurial policy. Submission deadline: 20th January 2027.
               </p>
 
               {/* Fact block & counters */}
@@ -178,7 +178,7 @@ export default function ConferenceAndTopics() {
             <div className="lg:col-span-7 flex flex-col gap-5">
               <div className="flex items-center justify-between">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#60a5fa]">
-                  Featured Discussion Topics
+                  Submission Tracks
                 </p>
                 <Link
                   href="/conference#topics"

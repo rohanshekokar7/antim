@@ -128,32 +128,20 @@ export default function NavNextConfo() {
           aria-label={siteContent.brand.navTitle}
           className="relative z-10 flex items-center gap-3 shrink-0 transition-opacity duration-300 hover:opacity-85"
         >
+          <img
+            src="/assets/logos/organiser-logo.png"
+            alt="E-Cell & RMSoEE IIT Kharagpur"
+            className={`hidden md:block h-12 lg:h-14 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
+          />
+          <span className={`hidden md:block h-7 w-px ${textLight ? "bg-white/25" : "bg-[#0f172a]/20"}`} />
           <Image
             src={siteContent.brand.logos.gesBanner}
             alt={siteContent.brand.logos.gesBannerAlt}
             width={180}
             height={42}
-            className={`h-8 sm:h-9 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
+            className={`h-9 sm:h-11 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
             priority
           />
-          <span className={`hidden md:block h-6 w-px ${textLight ? "bg-white/25" : "bg-[#0f172a]/20"}`} />
-          <img
-            src="/assets/logos/organiser-logo.png"
-            alt="E-Cell & RMSoEE IIT Kharagpur"
-            className={`hidden md:block h-7 lg:h-8 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
-          />
-          <img
-            src="/assets/logos/kgp-forge.png"
-            alt="KGP Forge"
-            className={`hidden xl:block h-7 w-auto object-contain transition-all duration-300 ${textLight ? "mix-blend-screen" : "invert mix-blend-multiply"}`}
-          />
-          <span className={`hidden xl:inline-flex items-center rounded px-2 py-0.5 ${textLight ? "bg-white" : ""}`}>
-            <img
-              src="/assets/logos/springer.png"
-              alt="Springer"
-              className="h-6 w-auto object-contain"
-            />
-          </span>
         </Link>
 
         {/* Desktop nav */}

@@ -56,8 +56,26 @@ export default function HeroNextConfo() {
             </span>
           </h1>
 
+          {/* In Association With (right below GLOBAL ENTREPRENEURSHIP SUMMIT 2027 on blue background) */}
+          <div className="mt-8 flex flex-wrap items-center justify-end gap-5 sm:gap-7">
+            <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/80">
+              In Association With
+            </p>
+            <img
+              src="/assets/logos/kgp-forge.png"
+              alt="KGP Forge — Accelerator For KGPians"
+              className="h-10 sm:h-12 w-auto object-contain mix-blend-screen"
+            />
+            <span className="hidden sm:block h-7 w-px bg-white/25" />
+            <img
+              src="/assets/logos/springer.png"
+              alt="Springer"
+              className="h-12 sm:h-14 w-auto object-contain invert hue-rotate-180"
+            />
+          </div>
+
           {/* Bottom bar: CTA left, location + date right */}
-          <div className="mt-20 lg:mt-28 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 lg:gap-12">
+          <div className="mt-14 lg:mt-20 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 lg:gap-12">
             {/* Left: tagline + description + button */}
             <div className="max-w-lg">
               <p className="text-2xl sm:text-3xl font-bold text-white uppercase tracking-wide">

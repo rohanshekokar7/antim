@@ -5,7 +5,7 @@ import { Calendar, Download, ExternalLink, FileCheck2, FileText } from "lucide-r
 export const metadata: Metadata = {
   title: "Submission Guidelines & Portal",
   description:
-    "Submission guidelines, 4–10 page format, official DOCX template, sample paper, and Springer submission portal for Entrepreneurship and Product Innovation Conference.",
+    "Submission guidelines, 4–10 page format, official DOCX template, sample paper, and Springer submission portal for Product Innovation & Entrepreneurship.",
 };
 
 const timeline = [
@@ -28,13 +28,13 @@ export default function SubmissionPage() {
         {/* Header */}
         <div className="mb-12">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#2563eb] mb-2">
-            Entrepreneurship and Product Innovation Conference
+            Product Innovation & Entrepreneurship
           </p>
           <h1 className="font-space-grotesk font-bold text-3xl sm:text-5xl text-[#0f172a] uppercase tracking-tight">
             Submission Guidelines, Format &amp; Portal
           </h1>
           <p className="mt-3 max-w-3xl text-[#475569]">
-            Review the official submission guidelines, formatting specifications (minimum 4 pages, maximum 10 pages), downloadable template and sample paper, and the Springer submission deadline (<span className="font-bold text-[#0f172a]">20th January 2027, 23:59 IST</span>) for the Entrepreneurship and Product Innovation Conference (5 – 7 Mar 2027 at IIT Kharagpur).
+            Review the official submission guidelines, formatting specifications (minimum 4 pages, maximum 10 pages), downloadable template and sample paper, and the Springer submission deadline (<span className="font-bold text-[#0f172a]">20th January 2027, 23:59 IST</span>) for the Product Innovation & Entrepreneurship (5 – 7 Mar 2027 at IIT Kharagpur).
           </p>
         </div>
 
@@ -190,7 +190,7 @@ export default function SubmissionPage() {
                 Springer Submission &amp; Peer Review Portal
               </h2>
               <p className="mt-3 text-sm sm:text-base text-white/80 leading-relaxed">
-                Paper submission and peer review for the Entrepreneurship and Product Innovation Conference are hosted and managed directly by <strong className="text-white">Springer</strong>. Prepare your manuscript using the Paper Template and Sample Paper above, then submit on the official Springer portal before <strong className="text-white">20th January 2027, 23:59 IST</strong>.
+                Paper submission and peer review for the Product Innovation & Entrepreneurship are hosted and managed directly by <strong className="text-white">Springer</strong>. Prepare your manuscript using the Paper Template and Sample Paper above, then submit on the official Springer portal before <strong className="text-white">20th January 2027, 23:59 IST</strong>.
               </p>
             </div>
 

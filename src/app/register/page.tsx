@@ -4,7 +4,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Register",
-  description: "Choose between GES Registration and Entrepreneurship and Product Innovation Conference Registration.",
+  description: "Choose between GES Registration and Product Innovation & Entrepreneurship Registration.",
 };
 
 export default function RegisterChoicePage() {
@@ -19,7 +19,7 @@ export default function RegisterChoicePage() {
             Choose Your Registration
           </h1>
           <p className="mt-3 text-[#475569] max-w-xl mx-auto">
-            Select whether you are registering as a GES Summit participant or as an Entrepreneurship and Product Innovation Conference delegate/presenter.
+            Select whether you are registering as a GES Summit participant or as an Product Innovation & Entrepreneurship delegate/presenter.
           </p>
         </div>
 

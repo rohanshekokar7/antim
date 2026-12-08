@@ -24,7 +24,7 @@ const registrations = [
   },
   {
     id: "CONF-2027-194028",
-    event: "Entrepreneurship and Product Innovation Conference",
+    event: "Product Innovation & Entrepreneurship",
     category: "Presenter (Early Bird)",
     paymentStatus: "Paid · ₹2,000",
     date: "05 Dec 2026",
