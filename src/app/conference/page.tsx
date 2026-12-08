@@ -172,7 +172,7 @@ export default function ConferencePage() {
 
           <div className="mt-8 flex flex-wrap items-center gap-8 border-t border-white/10 pt-6">
             <img
-              src="/assets/logos/organiser-logo.png"
+              src="/assets/logos/organiser-logo-light.png"
               alt="E-Cell IIT Kharagpur"
               className="h-11 sm:h-12 w-auto object-contain"
             />
@@ -181,13 +181,11 @@ export default function ConferencePage() {
               alt="KGP Forge — Accelerator For KGPians"
               className="h-11 sm:h-12 w-auto object-contain mix-blend-screen"
             />
-            <div className="rounded-lg bg-white px-3 py-1.5">
-              <img
-                src="/assets/logos/springer.png"
-                alt="Springer"
-                className="h-9 sm:h-11 w-auto object-contain"
-              />
-            </div>
+            <img
+              src="/assets/logos/springer.png"
+              alt="Springer"
+              className="h-14 sm:h-16 w-auto object-contain invert hue-rotate-180"
+            />
             <img
               src="/assets/logos/make-in-india.svg"
               alt="Make in India — Government of India Initiative"

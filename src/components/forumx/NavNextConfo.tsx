@@ -132,9 +132,9 @@ export default function NavNextConfo() {
             className="hidden md:block transition-opacity duration-300 hover:opacity-85"
           >
             <img
-              src="/assets/logos/organiser-logo.png"
+              src={textLight ? "/assets/logos/organiser-logo-light.png" : "/assets/logos/organiser-logo.png"}
               alt="E-Cell & RMSoEE IIT Kharagpur"
-              className={`h-12 lg:h-14 w-auto object-contain transition-all duration-300 ${textLight ? "invert hue-rotate-180" : ""}`}
+              className="h-12 lg:h-14 w-auto object-contain transition-all duration-300"
             />
           </a>
           <span className={`hidden md:block h-7 w-px ${textLight ? "bg-white/25" : "bg-[#0f172a]/20"}`} />

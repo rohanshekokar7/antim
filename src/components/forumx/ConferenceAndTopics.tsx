@@ -144,7 +144,7 @@ export default function ConferenceAndTopics() {
                 </p>
                 <div className="flex flex-wrap items-center gap-6">
                   <img
-                    src="/assets/logos/organiser-logo.png"
+                    src="/assets/logos/organiser-logo-light.png"
                     alt="E-Cell IIT Kharagpur"
                     className="h-10 sm:h-12 w-auto object-contain"
                   />
@@ -153,13 +153,11 @@ export default function ConferenceAndTopics() {
                     alt="KGP Forge — Accelerator For KGPians"
                     className="h-10 sm:h-12 w-auto object-contain mix-blend-screen"
                   />
-                  <div className="rounded-lg bg-white px-3 py-1.5">
-                    <img
-                      src="/assets/logos/springer.png"
-                      alt="Springer"
-                      className="h-9 sm:h-11 w-auto object-contain"
-                    />
-                  </div>
+                  <img
+                    src="/assets/logos/springer.png"
+                    alt="Springer"
+                    className="h-14 sm:h-16 w-auto object-contain invert hue-rotate-180"
+                  />
                   <img
                     src="/assets/logos/make-in-india.svg"
                     alt="Make in India — Government of India Initiative"
