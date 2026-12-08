@@ -117,8 +117,8 @@ export default function FooterNextConfo() {
               </form>
             </div>
 
-            {/* Right: 2 link columns */}
-            <div className="grid grid-cols-2 gap-12 sm:gap-24 lg:pr-8">
+            {/* Right: 3 link columns (including Incubators) */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-10 sm:gap-12 lg:pr-4">
               <ul className="space-y-3.5">
                 {leftLinks.map((l) => (
                   <li key={l.href + l.label}>
@@ -143,6 +143,30 @@ export default function FooterNextConfo() {
                   </li>
                 ))}
               </ul>
+              <div className="col-span-2 sm:col-span-1">
+                <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#60a5fa]">
+                  Incubators
+                </p>
+                <ul className="space-y-3">
+                  {[
+                    { label: "STEP IIT Kharagpur", href: "https://www.step-iitkgp.org/" },
+                    { label: "AFBIC IIT Kharagpur", href: "https://afbic.iitkgp.ac.in/" },
+                    { label: "RMSoEE IIT Kharagpur", href: "https://see.iitkgp.ac.in/" },
+                    { label: "AI4ICPS I-Hub", href: "https://www.ai4icps.in/" },
+                  ].map((inc) => (
+                    <li key={inc.label}>
+                      <a
+                        href={inc.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[14px] text-white/75 transition-colors hover:text-white"
+                      >
+                        {inc.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
 

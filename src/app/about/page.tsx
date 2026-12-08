@@ -61,7 +61,7 @@ export default function AboutPage() {
             <img
               src="/assets/logos/organiser-logo.png"
               alt="E-Cell IIT Kharagpur"
-              className="h-11 sm:h-12 w-auto object-contain invert hue-rotate-180"
+              className="h-11 sm:h-12 w-auto object-contain"
             />
             <img
               src="/assets/logos/kgp-forge.png"
