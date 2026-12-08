@@ -45,7 +45,7 @@ export default function HeroNextConfo() {
 
       {/* ─── BLUE SECTION ─── */}
       <section data-hero-end data-dark-section className="relative bg-[#2563eb] pb-10 lg:pb-14">
-        <div className="mx-auto max-w-[1400px] px-6 pt-6 lg:px-10 lg:pt-10">
+        <div className="mx-auto max-w-[1400px] px-6 pt-2 lg:px-10 lg:pt-4">
           {/* Headline: GLOBAL ENTREPRENEURSHIP left, SUMMIT 2027 right-aligned below */}
           <h1>
             <span className="mb-2 block font-extrabold italic tracking-[-0.03em] [word-spacing:0.25em] text-white text-[1.9rem] sm:text-[3rem] md:text-[4rem] lg:text-[4.75rem] xl:text-[5.5rem] leading-[0.95] uppercase">
@@ -57,7 +57,7 @@ export default function HeroNextConfo() {
           </h1>
 
           {/* In Association With (right below GLOBAL ENTREPRENEURSHIP SUMMIT 2027 on blue background) */}
-          <div className="mt-8 flex flex-wrap items-center justify-end gap-5 sm:gap-7">
+          <div className="mt-3 flex flex-wrap items-center justify-end gap-5 sm:gap-7">
             <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/80">
               In Association With
             </p>
@@ -70,7 +70,7 @@ export default function HeroNextConfo() {
             <img
               src="/assets/logos/springer.png"
               alt="Springer"
-              className="h-12 sm:h-14 w-auto object-contain invert hue-rotate-180"
+              className="h-14 sm:h-16 w-auto object-contain invert hue-rotate-180"
             />
           </div>
 
