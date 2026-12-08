@@ -19,7 +19,7 @@ const statuses = ["Submitted", "Under review", "Accepted", "Revision requested",
 export default function AdminPage() {
   const [tab, setTab] = useState<"submissions" | "registrations" | "settings">("submissions");
   const [subs, setSubs] = useState(initialSubs);
-  const [abstractDeadline, setAbstractDeadline] = useState("15 Dec 2026");
+  const [abstractDeadline, setAbstractDeadline] = useState("20 Jan 2027");
   const [earlyBirdDeadline, setEarlyBirdDeadline] = useState("10 Jan 2027");
   const [savedNotice, setSavedNotice] = useState(false);
 

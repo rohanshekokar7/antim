@@ -17,21 +17,21 @@ import {
 const featuredTopics = [
   {
     track: "Track 01",
-    title: "DeepTech, AI & Frontier Venture Scaling",
+    title: "Zero-to-One Product Discovery & PMF",
     description:
-      "Commercializing foundational AI, robotics, and climate-tech research from university labs into globally competitive startups.",
+      "Customer validation, rapid MVP iteration, achieving Product-Market Fit, and early user acquisition for emerging startups.",
   },
   {
     track: "Track 02",
-    title: "Entrepreneurial Finance & Emerging Capital",
+    title: "Startup Fundraising, Seed Capital & Unit Economics",
     description:
-      "Venture capital cycles, blended finance, non-dilutive R&D grants, and cross-border fundraising strategies in South Asia.",
+      "Pitching angel investors and VCs, term sheets, cap-table strategy, burn management, and capital-efficient unit economics.",
   },
   {
     track: "Track 03",
-    title: "University Spinouts & Policy Frameworks",
+    title: "AI-Native Products & DeepTech Commercialization",
     description:
-      "Technology transfer offices, IP licensing models, regulatory sandboxes, and academia-industry innovation corridors.",
+      "Building defensible AI/ML, SaaS, and hardware startups from campus prototype to enterprise-grade global scale.",
   },
 ];
 
@@ -80,7 +80,7 @@ const benefits = [
 export default function ConferenceAndTopics() {
   return (
     <>
-      {/* 5.5 & 5.6 Research Conference + Discussion Topics */}
+      {/* 5.5 & 5.6 Entrepreneurship and Product Innovation Conference + Discussion Topics */}
       <section id="conference" className="bg-[#0f172a] py-20 lg:py-28 text-white">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
@@ -92,13 +92,13 @@ export default function ConferenceAndTopics() {
               className="lg:col-span-5"
             >
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#60a5fa] mb-3">
-                Academic &amp; Research Track
+                30 Jan – 1 Feb 2027 · Deadline: 20 Jan 2027
               </p>
-              <h2 className="font-space-grotesk font-bold text-[2.25rem] sm:text-[3rem] leading-[1.08] tracking-tight uppercase">
-                Research Conference
+              <h2 className="font-space-grotesk font-bold text-[2rem] sm:text-[2.6rem] leading-[1.08] tracking-tight uppercase">
+                Entrepreneurship and Product Innovation Conference
               </h2>
               <p className="mt-4 text-[16px] leading-relaxed text-white/75">
-                Co-hosted with Global Entrepreneurship Summit 2027 at IIT Kharagpur, the Research Conference convenes scholars, doctoral researchers, and founders to examine venture creation, deep-tech commercialization, and entrepreneurial policy. Original papers, case studies, and pitch decks are welcome.
+                Co-hosted on the same dates as Global Entrepreneurship Summit 2027 (30 Jan – 1 Feb 2027) at IIT Kharagpur, the Entrepreneurship and Product Innovation Conference convenes scholars, product leaders, and founders to examine venture creation, product innovation, and entrepreneurial policy. Submission deadline: 20th January 2027.
               </p>
 
               {/* Fact block & counters */}
@@ -133,8 +133,27 @@ export default function ConferenceAndTopics() {
                   href="/submission"
                   className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:border-white hover:bg-white/10"
                 >
-                  Submit Paper
+                  Submission Guidelines
                 </Link>
+              </div>
+
+              {/* Organisers & Ecosystem Logos (Light logos for dark section) */}
+              <div className="mt-10 border-t border-white/10 pt-6">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/50 mb-4">
+                  Organised &amp; Powered By
+                </p>
+                <div className="flex flex-wrap items-center gap-6">
+                  <img
+                    src="/assets/logos/organiser-logo.png"
+                    alt="E-Cell IIT Kharagpur"
+                    className="h-10 sm:h-12 w-auto object-contain"
+                  />
+                  <img
+                    src="/assets/logos/kgp-forge.png"
+                    alt="KGP Forge — Accelerator For KGPians"
+                    className="h-10 sm:h-12 w-auto object-contain mix-blend-screen"
+                  />
+                </div>
               </div>
             </motion.div>
 

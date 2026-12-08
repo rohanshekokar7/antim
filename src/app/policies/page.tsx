@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 const sections = [
   {
     title: "Terms & Conditions",
-    body: "Registration for GES 2027 and the Research Conference is subject to verification and seat availability. Conference delegate fees are non-refundable after 20 Jan 2027; substitutions may be requested via the Secretariat.",
+    body: "Registration for GES 2027 and the Entrepreneurship and Product Innovation Conference is subject to verification and seat availability. Conference delegate fees are non-refundable after 20 Jan 2027; substitutions may be requested via the Secretariat.",
   },
   {
     title: "Privacy Policy",

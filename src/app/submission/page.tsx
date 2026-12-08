@@ -5,22 +5,21 @@ import Link from "next/link";
 import { Calendar, CheckCircle2, FileText, Upload } from "lucide-react";
 
 const timeline = [
-  { milestone: "Call for papers opens", date: "15 Nov 2026 (IST)", status: "Open" },
-  { milestone: "Abstract submission deadline", date: "15 Dec 2026, 23:59 IST", status: "Open" },
-  { milestone: "Notification of abstract acceptance", date: "28 Dec 2026 (IST)", status: "Upcoming" },
-  { milestone: "Early bird registration deadline", date: "10 Jan 2027, 23:59 IST", status: "Upcoming" },
-  { milestone: "Full paper / final submission deadline", date: "18 Jan 2027, 23:59 IST", status: "Upcoming" },
-  { milestone: "Final registration deadline", date: "25 Jan 2027, 23:59 IST", status: "Upcoming" },
-  { milestone: "Conference dates", date: "29 Jan – 1 Feb 2027 (IST)", status: "Upcoming" },
+  { milestone: "Call for papers & proposals opens", date: "15 Nov 2026 (IST)", status: "Open" },
+  { milestone: "Submission deadline (Abstracts, Papers, Case Studies & Pitch Decks)", date: "20 Jan 2027, 23:59 IST", status: "Open" },
+  { milestone: "Early bird registration deadline", date: "10 Jan 2027, 23:59 IST", status: "Open" },
+  { milestone: "Notification of acceptance", date: "24 Jan 2027 (IST)", status: "Upcoming" },
+  { milestone: "Final registration deadline", date: "27 Jan 2027, 23:59 IST", status: "Upcoming" },
+  { milestone: "Conference dates (same as GES 2027)", date: "30 Jan – 1 Feb 2027 (IST)", status: "Upcoming" },
 ];
 
 const tracks = [
-  "Track 01: DeepTech, AI & Frontier Venture Scaling",
-  "Track 02: Entrepreneurial Finance & Emerging Capital",
-  "Track 03: University Spinouts & Policy Frameworks",
-  "Track 04: Social Entrepreneurship & Inclusive Growth",
-  "Track 05: Corporate Innovation & Open Ecosystems",
-  "Track 06: Founder Resilience, Ethics & Governance",
+  "Track 01: Zero-to-One Product Discovery & PMF",
+  "Track 02: Startup Fundraising, Seed Capital & Unit Economics",
+  "Track 03: AI-Native Products & DeepTech Commercialization",
+  "Track 04: Go-To-Market, Growth Loops & Brand Building",
+  "Track 05: Startup Operations, Founding Teams & Hiring",
+  "Track 06: Founder Resilience, Governance & Global Expansion",
 ];
 
 export default function SubmissionPage() {
@@ -49,15 +48,44 @@ export default function SubmissionPage() {
         {/* Header */}
         <div className="mb-12">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#2563eb] mb-2">
-            Research Conference
+            Entrepreneurship and Product Innovation Conference
           </p>
           <h1 className="font-space-grotesk font-bold text-3xl sm:text-5xl text-[#0f172a] uppercase tracking-tight">
-            Paper Submission &amp; Timeline
+            Submission Guidelines, Format &amp; Portal
           </h1>
-          <p className="mt-3 max-w-2xl text-[#475569]">
-            Submit your abstract, full paper, case study, or pitch deck for GES Research Conference 2027. All times are in Indian Standard Time (IST / UTC+5:30).
+          <p className="mt-3 max-w-3xl text-[#475569]">
+            Review the official submission guidelines, formatting specifications, and deadline (<span className="font-bold text-[#0f172a]">20th January 2027, 23:59 IST</span>) for the Entrepreneurship and Product Innovation Conference (30 Jan – 1 Feb 2027 at IIT Kharagpur).
           </p>
         </div>
+
+        {/* Submission Guidelines & Format Specs */}
+        <section className="mb-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="rounded-3xl bg-white p-6 sm:p-8 border border-[#e2e8f0] shadow-sm">
+            <h2 className="font-space-grotesk text-xl font-bold text-[#0f172a] uppercase">
+              Submission Guidelines
+            </h2>
+            <ul className="mt-4 space-y-2.5 text-sm text-[#475569] leading-relaxed list-disc pl-5">
+              <li>Submit original, unpublished work aligned with any of the 6 conference tracks.</li>
+              <li>Accepted categories: Abstracts, Full Research Papers, Teaching Case Studies, and Product/Venture Pitch Decks.</li>
+              <li>All submissions are due by <strong className="text-[#0f172a]">20th January 2027 (23:59 IST)</strong>.</li>
+              <li>At least one author must complete Conference Registration to present in person at IIT Kharagpur (30 Jan – 1 Feb 2027).</li>
+              <li>Submissions undergo editorial &amp; peer screening; plagiarism above 15% results in automatic rejection.</li>
+            </ul>
+          </div>
+
+          <div className="rounded-3xl bg-[#0f172a] p-6 sm:p-8 text-white shadow-sm">
+            <h2 className="font-space-grotesk text-xl font-bold uppercase">
+              Submission Format &amp; Structure
+            </h2>
+            <ul className="mt-4 space-y-2.5 text-sm text-white/80 leading-relaxed list-disc pl-5">
+              <li><strong className="text-white">File Format:</strong> PDF or DOCX (max 10 MB; Pitch Decks in PDF).</li>
+              <li><strong className="text-white">Typography &amp; Layout:</strong> A4 page, 1-inch margins, Times New Roman or Inter 11 pt, 1.5 line spacing.</li>
+              <li><strong className="text-white">Length Limits:</strong> Abstracts 250–400 words; Full Papers 4,000–7,000 words; Case Studies 2,500–5,000 words; Pitch Decks 10–15 slides.</li>
+              <li><strong className="text-white">Citation Style:</strong> APA 7th Edition or IEEE numbered references.</li>
+              <li><strong className="text-white">Required Sections:</strong> Title, Author(s) &amp; Affiliation, Abstract, 4–6 Keywords, Introduction, Methodology/Design, Findings, and References.</li>
+            </ul>
+          </div>
+        </section>
 
         {/* 6.1 Submission Timeline */}
         <section className="mb-16 rounded-3xl bg-white p-6 sm:p-10 border border-[#e2e8f0] shadow-sm">

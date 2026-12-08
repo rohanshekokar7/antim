@@ -24,7 +24,7 @@ const registrations = [
   },
   {
     id: "CONF-2027-194028",
-    event: "GES Research Conference",
+    event: "Entrepreneurship and Product Innovation Conference",
     category: "Presenter (Early Bird)",
     paymentStatus: "Paid · ₹2,000",
     date: "05 Dec 2026",

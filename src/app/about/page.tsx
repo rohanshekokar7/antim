@@ -5,7 +5,7 @@ import { siteContent } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `About Global Entrepreneurship Summit 2027 and the Research Conference at IIT Kharagpur.`,
+  description: `About Global Entrepreneurship Summit 2027 and the Entrepreneurship and Product Innovation Conference at IIT Kharagpur.`,
 };
 
 export default function AboutPage() {
@@ -35,10 +35,10 @@ export default function AboutPage() {
           </div>
           <div className="rounded-3xl bg-[#0f172a] p-8 text-white shadow-xl">
             <h2 className="font-space-grotesk text-2xl font-bold uppercase">
-              About the Research Conference
+              About the Entrepreneurship and Product Innovation Conference
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-white/80">
-              Running alongside GES 2027, the Research Conference bridges scholarly rigor and venture practice. Researchers, doctoral candidates, and deep-tech practitioners present original papers, case studies, and commercialization frameworks across AI, Entrepreneurial Finance, University Spinouts, and Inclusive Innovation.
+              Running alongside GES 2027 (30 Jan – 1 Feb 2027), the Entrepreneurship and Product Innovation Conference bridges scholarly rigor and venture practice. Researchers, product leaders, and deep-tech practitioners present original papers, case studies, and commercialization frameworks across AI, Entrepreneurial Finance, University Spinouts, and Inclusive Innovation.
             </p>
           </div>
         </div>
@@ -51,6 +51,24 @@ export default function AboutPage() {
             className="object-cover"
             sizes="1200px"
           />
+        </div>
+
+        <div className="mb-14 rounded-2xl bg-white p-6 border border-[#e2e8f0] shadow-sm flex flex-wrap items-center justify-between gap-6">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#64748b]">
+            Organisers &amp; Accelerator Partner
+          </p>
+          <div className="flex flex-wrap items-center gap-8">
+            <img
+              src="/assets/logos/organiser-logo.png"
+              alt="E-Cell IIT Kharagpur"
+              className="h-11 sm:h-12 w-auto object-contain invert hue-rotate-180"
+            />
+            <img
+              src="/assets/logos/kgp-forge.png"
+              alt="KGP Forge — Accelerator For KGPians"
+              className="h-11 sm:h-12 w-auto object-contain invert mix-blend-multiply"
+            />
+          </div>
         </div>
 
         <div className="flex flex-wrap gap-4">

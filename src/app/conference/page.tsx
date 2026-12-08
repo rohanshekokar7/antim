@@ -4,46 +4,46 @@ import { Calendar, MapPin, Users, ArrowRight, FileText } from "lucide-react";
 import { siteContent } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Research Conference",
-  description: `Research Conference tracks, discussion topics, and important dates at ${siteContent.brand.eventName}.`,
+  title: "Entrepreneurship and Product Innovation Conference",
+  description: `Entrepreneurship and Product Innovation Conference tracks, discussion topics, and important dates at ${siteContent.brand.eventName}.`,
 };
 
 const discussionTopics = [
   {
     track: "Track 01",
-    title: "DeepTech, AI & Frontier Venture Scaling",
+    title: "Zero-to-One Product Discovery & PMF",
     description:
-      "Commercializing foundational AI, robotics, biotech, and climate-tech research from university labs into globally competitive ventures.",
+      "Customer validation, rapid MVP iteration, achieving Product-Market Fit, and early user acquisition for emerging startups.",
   },
   {
     track: "Track 02",
-    title: "Entrepreneurial Finance & Emerging Capital",
+    title: "Startup Fundraising, Seed Capital & Unit Economics",
     description:
-      "Venture capital cycles, blended finance, non-dilutive R&D grants, and cross-border fundraising strategies across emerging markets.",
+      "Pitching angel investors and VCs, term sheets, cap-table strategy, burn management, and capital-efficient unit economics.",
   },
   {
     track: "Track 03",
-    title: "University Spinouts & Policy Frameworks",
+    title: "AI-Native Products & DeepTech Commercialization",
     description:
-      "Technology transfer offices, IP licensing models, regulatory sandboxes, and academia-industry innovation corridors.",
+      "Building defensible AI/ML, SaaS, and hardware startups from campus prototype to enterprise-grade global scale.",
   },
   {
     track: "Track 04",
-    title: "Social Entrepreneurship & Inclusive Growth",
+    title: "Go-To-Market, Growth Loops & Brand Building",
     description:
-      "Sustainable business models addressing healthcare, agritech, edtech, and financial inclusion at scale.",
+      "Product-led growth (PLG), B2B/D2C distribution playbooks, pricing models, and high-retention customer onboarding.",
   },
   {
     track: "Track 05",
-    title: "Corporate Innovation & Open Ecosystems",
+    title: "Startup Operations, Founding Teams & Hiring",
     description:
-      "Corporate venture capital, startup-enterprise partnerships, and intrapreneurship in legacy industries.",
+      "Co-founder dynamics, hiring your first 20 builders, ESOP design, and sustaining execution velocity under constraints.",
   },
   {
     track: "Track 06",
-    title: "Founder Resilience, Ethics & Governance",
+    title: "Founder Resilience, Governance & Global Expansion",
     description:
-      "Startup governance, ethical AI deployment, founder mental health, and capital-efficient unit economics.",
+      "Navigating pivots, startup board governance, cross-border scaling from India, and building enduring category leaders.",
   },
 ];
 
@@ -84,18 +84,18 @@ export default function ConferencePage() {
             Academic &amp; Innovation Track
           </p>
           <h1 className="font-space-grotesk font-bold text-3xl sm:text-5xl uppercase tracking-tight">
-            GES Research Conference 2027
+            Entrepreneurship and Product Innovation Conference
           </h1>
           <p className="mt-4 max-w-3xl text-base sm:text-lg text-white/80 leading-relaxed">
-            The Research Conference brings together faculty, doctoral scholars, industry researchers, and deep-tech founders at IIT Kharagpur. Accepted submissions include original research papers, teaching case studies, and venture pitch decks, with selected proceedings published in partner journals.
+            Held on the same dates as GES 2027 (30 Jan – 1 Feb 2027) at IIT Kharagpur, the Entrepreneurship and Product Innovation Conference brings together faculty, doctoral scholars, product leaders, and deep-tech founders. Submission deadline is 20th January 2027.
           </p>
 
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-white/10 pt-8 text-sm">
             <div className="flex items-center gap-3">
               <Calendar className="h-5 w-5 text-[#60a5fa] shrink-0" />
               <div>
-                <p className="font-bold">29 Jan – 1 Feb 2027</p>
-                <p className="text-white/60">Starts 09:00 IST Daily</p>
+                <p className="font-bold">30 Jan – 1 Feb 2027</p>
+                <p className="text-white/60">Same dates as GES · 09:00 IST Daily</p>
               </div>
             </div>
             <div className="flex items-center gap-3">
@@ -119,7 +119,7 @@ export default function ConferencePage() {
               href="/submission"
               className="inline-flex items-center gap-2 rounded-full bg-[#2563eb] px-6 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-[#1d4ed8]"
             >
-              <FileText className="h-4 w-4" /> Submit a Paper
+              <FileText className="h-4 w-4" /> Submission Guidelines &amp; Portal
             </Link>
             <Link
               href="/register/conference"
@@ -127,6 +127,19 @@ export default function ConferencePage() {
             >
               Register as Delegate <ArrowRight className="h-4 w-4" />
             </Link>
+          </div>
+
+          <div className="mt-8 flex flex-wrap items-center gap-8 border-t border-white/10 pt-6">
+            <img
+              src="/assets/logos/organiser-logo.png"
+              alt="E-Cell IIT Kharagpur"
+              className="h-11 sm:h-12 w-auto object-contain"
+            />
+            <img
+              src="/assets/logos/kgp-forge.png"
+              alt="KGP Forge — Accelerator For KGPians"
+              className="h-11 sm:h-12 w-auto object-contain mix-blend-screen"
+            />
           </div>
         </section>
 
