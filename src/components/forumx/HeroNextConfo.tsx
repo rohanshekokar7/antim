@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { useRef } from "react";
 import HoverAnimationButton from "@/components/ui/HoverAnimationButton";
 import Image from "next/image";
+import Link from "next/link";
 import { siteContent } from "@/content/site";
 
 export default function HeroNextConfo() {
@@ -92,8 +93,19 @@ export default function HeroNextConfo() {
               </HoverAnimationButton>
             </div>
 
-            {/* Right: location + date boxes */}
+            {/* Right: submission deadline + location + date boxes */}
             <div className="flex flex-wrap items-center gap-4 lg:gap-5">
+              <Link
+                href="/submission"
+                className="flex items-center gap-3 bg-white px-6 py-4 text-[#0f172a] shadow-lg transition hover:bg-[#eff6ff]"
+              >
+                <svg className="h-5 w-5 shrink-0 text-[#2563eb]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span className="text-base font-bold uppercase tracking-widest">
+                  Submission Deadline: 20 Jan 2027
+                </span>
+              </Link>
               <div className="flex items-center gap-3 bg-[#1d4ed8] px-6 py-4 text-white">
                 <svg className="h-5 w-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z" />

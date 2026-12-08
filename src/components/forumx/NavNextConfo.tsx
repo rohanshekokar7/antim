@@ -131,7 +131,7 @@ export default function NavNextConfo() {
           <img
             src="/assets/logos/organiser-logo.png"
             alt="E-Cell & RMSoEE IIT Kharagpur"
-            className={`hidden md:block h-12 lg:h-14 w-auto object-contain transition-all duration-300 ${textLight ? "" : "invert hue-rotate-180"}`}
+            className={`hidden md:block h-12 lg:h-14 w-auto object-contain transition-all duration-300 ${textLight ? "invert hue-rotate-180" : ""}`}
           />
           <span className={`hidden md:block h-7 w-px ${textLight ? "bg-white/25" : "bg-[#0f172a]/20"}`} />
           <Image
